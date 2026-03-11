@@ -17,3 +17,8 @@ Move the created shortcut into this Startup folder.
 
 Restart your computer so the program will automatically launch when you sign in.
 ​
+
+
+Darf alles: Nutzen, kopieren, ändern, verkaufen – auch kommerziell.
+Bedingung: Copyright „Copyright (c) 2026 Playtzt“ + diesen Text drinlassen.
+Keine Garantie, keine Haftung.
