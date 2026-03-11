@@ -10,7 +10,6 @@ Starte deinen Computer neu, damit das Programm automatisch beim Anmelden gestart
 
 🛠️ Setup (English)
 Create a shortcut to the .exe file.
-​
 
 Press Windows + R, type shell:startup, and press Enter. This opens the Startup folder.
 
